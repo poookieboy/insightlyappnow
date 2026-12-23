@@ -208,7 +208,7 @@ Rules:
      * The Gemini diagnostic confirmed that this model is
      * available to the current API key.
      */
-    const model = "gemini-2.5-flash";
+    const model = "gemini-3.5-flash-lite";
 
     const endpoint =
       `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(
