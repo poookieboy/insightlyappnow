@@ -16,7 +16,7 @@ export type Database = {
     Tables: {
       ai_curriculum_notes: {
         Row: {
-          body: Json
+          body: NonNullable<Json>
           created_at: string
           curriculum: string
           grade: string
@@ -25,8 +25,9 @@ export type Database = {
           topic: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          body: Json
+          body: NonNullable<Json>
           created_at?: string
           curriculum: string
           grade: string
@@ -36,7 +37,7 @@ export type Database = {
           updated_at?: string
         }
         Update: {
-          body?: Json
+          body?: NonNullable<Json>
           created_at?: string
           curriculum?: string
           grade?: string
@@ -57,6 +58,7 @@ export type Database = {
           phone: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -85,6 +87,7 @@ export type Database = {
           tos_version: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           accepted_at?: string
           id?: string
@@ -113,6 +116,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -143,7 +147,7 @@ export type Database = {
           created_at: string
           failure_reason: string | null
           id: string
-          metadata: Json
+          metadata: NonNullable<Json>
           phone: string | null
           plan: string | null
           provider: string
@@ -155,12 +159,13 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
           failure_reason?: string | null
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           phone?: string | null
           plan?: string | null
           provider?: string
@@ -177,7 +182,7 @@ export type Database = {
           created_at?: string
           failure_reason?: string | null
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           phone?: string | null
           plan?: string | null
           provider?: string
@@ -202,6 +207,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -226,7 +232,7 @@ export type Database = {
       }
       quiz_attempts: {
         Row: {
-          answers: Json
+          answers: NonNullable<Json>
           created_at: string
           curriculum: string
           difficulty: string | null
@@ -236,7 +242,7 @@ export type Database = {
           id: string
           mcq_score: number | null
           mcq_total: number | null
-          questions: Json
+          questions: NonNullable<Json>
           subject: string
           time_spent_seconds: number | null
           topics: string[]
@@ -244,8 +250,9 @@ export type Database = {
           user_id: string
           written_scores: Json | null
         }
+        ComputedFields: never
         Insert: {
-          answers?: Json
+          answers?: NonNullable<Json>
           created_at?: string
           curriculum: string
           difficulty?: string | null
@@ -255,7 +262,7 @@ export type Database = {
           id?: string
           mcq_score?: number | null
           mcq_total?: number | null
-          questions: Json
+          questions: NonNullable<Json>
           subject: string
           time_spent_seconds?: number | null
           topics?: string[]
@@ -264,7 +271,7 @@ export type Database = {
           written_scores?: Json | null
         }
         Update: {
-          answers?: Json
+          answers?: NonNullable<Json>
           created_at?: string
           curriculum?: string
           difficulty?: string | null
@@ -274,7 +281,7 @@ export type Database = {
           id?: string
           mcq_score?: number | null
           mcq_total?: number | null
-          questions?: Json
+          questions?: NonNullable<Json>
           subject?: string
           time_spent_seconds?: number | null
           topics?: string[]
@@ -292,6 +299,7 @@ export type Database = {
           milestone: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           hours?: number
@@ -317,6 +325,7 @@ export type Database = {
           referred_user_id: string
           referrer_id: string
         }
+        ComputedFields: never
         Insert: {
           code_used: string
           confirmed_at?: string
@@ -348,6 +357,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -400,6 +410,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -456,7 +467,7 @@ export type Database = {
           id: string
           is_encrypted: boolean
           is_locked: boolean
-          media: Json
+          media: NonNullable<Json>
           password_hash: string | null
           pinned: boolean
           tags: string[]
@@ -464,6 +475,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           background_style?: string | null
           category_id?: string | null
@@ -475,7 +487,7 @@ export type Database = {
           id?: string
           is_encrypted?: boolean
           is_locked?: boolean
-          media?: Json
+          media?: NonNullable<Json>
           password_hash?: string | null
           pinned?: boolean
           tags?: string[]
@@ -494,7 +506,7 @@ export type Database = {
           id?: string
           is_encrypted?: boolean
           is_locked?: boolean
-          media?: Json
+          media?: NonNullable<Json>
           password_hash?: string | null
           pinned?: boolean
           tags?: string[]
@@ -519,6 +531,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -536,21 +549,22 @@ export type Database = {
       user_state: {
         Row: {
           created_at: string
-          data: Json
+          data: NonNullable<Json>
           device_id: string | null
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           device_id?: string | null
           updated_at?: string
           user_id: string
         }
         Update: {
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           device_id?: string | null
           updated_at?: string
           user_id?: string
@@ -571,6 +585,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -605,7 +620,7 @@ export type Database = {
     }
     Functions: {
       claim_referral: { Args: { p_code: string }; Returns: Json }
-      gen_referral_code: { Args: never; Returns: string }
+      gen_referral_code: { Args: Record<PropertyKey, never>; Returns: string }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
